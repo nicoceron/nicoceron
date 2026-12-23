@@ -1,4 +1,4 @@
-### Nicolás Cerón
+### Nicolas Ceron
 
 Building software, data tools, and websites at **[Dimatte](https://dimatte.com)** and **[Dardo](https://dardo.studio)** — mostly in **Rust**, **TypeScript**, and **Python**.
 
